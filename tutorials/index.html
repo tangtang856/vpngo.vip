@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>使用教程 — 全平台客户端配置、分流规则与排障指南 | vpngo.vip</title>
+    <meta name="description" content="覆盖 Windows、macOS、iOS、Android 与路由器的 50 篇客户端配置及排障教程。" />
+    <link rel="canonical" href="https://vpngo.vip/tutorials/index.html" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body id="top">
+    <a href="#main-content" class="sr-only">跳到主要内容</a>
+    <div class="pill-header-wrap">
+      <header class="pill-nav-bar">
+        <a href="../index.html" class="brand-pill" aria-label="VPNGo 机场节点知识库 首页">
+          <span class="brand-icon" aria-hidden="true">VG</span>
+          <span>vpngo.vip</span>
+        </a>
+        <nav class="pill-links" aria-label="主导航">
+          <a href="../index.html">首页</a>
+          <a href="../knowledge/index.html">知识库</a>
+          <a href="../recommendations/index.html">机场推荐</a>
+          <a href="../rankings/index.html">机场排行</a>
+          <a href="../reviews/index.html">机场测评</a>
+          <a href="../tutorials/index.html" aria-current="page">使用教程</a>
+          <a href="../blog/index.html">博客文章</a>
+          <a href="../compare.html">机场对比器</a>
+        </nav>
+        <div class="pill-actions">
+          <details class="contact-popover">
+            <summary class="pill-contact-btn" aria-label="展开联络我们菜单">联络我们</summary>
+            <div class="contact-panel" role="dialog" aria-label="商务合作与内容联络">
+              <p class="contact-panel-title">商务合作与内容联络</p>
+              <p class="contact-panel-desc">欢迎就节点收录、套餐资费勘误、深度测评合作或站点建议与我们取得联系。</p>
+              <div class="contact-btn-stack">
+                <a href="mailto:xintangtang888@gmail.com" class="contact-action contact-gmail">
+                  <span class="contact-action-icon" aria-hidden="true">M</span>
+                  <span class="contact-action-text"><strong>Gmail 官方邮箱</strong><span>xintangtang888@gmail.com</span></span>
+                </a>
+                <a href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer" class="contact-action contact-tg">
+                  <span class="contact-action-icon" aria-hidden="true">TG</span>
+                  <span class="contact-action-text"><strong>Telegram 实时联络</strong><span>@xintangtang</span></span>
+                </a>
+              </div>
+              <div class="contact-panel-foot"><span>通常 24–48 小时内回复</span><a href="../contact.html">详细说明 →</a></div>
+            </div>
+          </details>
+          <a href="../search.html" class="pill-search-link">站内搜索</a>
+        </div>
+      </header>
+    </div>
+    <main id="main-content" class="canvas-780">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="../index.html">首页</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">使用教程</span>
+      </nav>
+
+      <div class="canvas-card" style="margin-bottom:1.5rem;">
+        <span class="badge">使用教程栏目 · 共 50 篇</span>
+        <h1>使用教程 — 全平台客户端配置、分流规则与排障指南</h1>
+        <p style="color:var(--text-2);margin-bottom:1rem;">从零开始的客户端上手指南，涵盖订阅导入、TUN 模式、规则分流与常见故障排查。</p>
+        <input id="sec-filter" type="search" placeholder="在本栏目 50 篇中快速筛选关键词..." style="width:100%;padding:0.55rem 0.9rem;border:1px solid var(--border);border-radius:999px;background:var(--surface-muted);font-size:0.95rem;" />
+      </div>
+
+      <div id="sec-list" style="display:flex;flex-direction:column;gap:1rem;">
+        <article class="tile sec-item" data-search="clash verge rev 桌面端新手配置教程：从订阅导入到规则分流 windows/macos 手把手演示导入机场订阅、选择 rule 模式及开启系统代理或 tun 模式。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            Windows/macOS · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="clash-verge-setup-guide.html" style="color:var(--text);">Clash Verge Rev 桌面端新手配置教程：从订阅导入到规则分流</a></h2>
+          <p>手把手演示导入机场订阅、选择 Rule 模式及开启系统代理或 TUN 模式。</p>
+          <a href="clash-verge-setup-guide.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="代理连接后打不开网页？规则分流与常见 dns 解析故障排查清单 故障排查 汇总系统时间、浏览器扩展冲突、代理残留与 dns 模式切换排查方法。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            故障排查 · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="rule-routing-and-dns-troubleshooting.html" style="color:var(--text);">代理连接后打不开网页？规则分流与常见 DNS 解析故障排查清单</a></h2>
+          <p>汇总系统时间、浏览器扩展冲突、代理残留与 DNS 模式切换排查方法。</p>
+          <a href="rule-routing-and-dns-troubleshooting.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="windows 端 v2rayn 安装与订阅导入保姆级教程 windows 详解 v2rayn 核心切换（xray/sing-box）、订阅更新与系统代理设置。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            Windows · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="windows-v2rayn-setup-guide.html" style="color:var(--text);">Windows 端 v2rayN 安装与订阅导入保姆级教程</a></h2>
+          <p>详解 v2rayN 核心切换（Xray/Sing-box）、订阅更新与系统代理设置。</p>
+          <a href="windows-v2rayn-setup-guide.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="flclash 跨平台客户端 windows 上手与极简模式配置 windows 介绍基于 mihomo 内核的 flclash 安装、导入订阅与开机自启设置。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            Windows · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="windows-flclash-beginner-guide.html" style="color:var(--text);">FlClash 跨平台客户端 Windows 上手与极简模式配置</a></h2>
+          <p>介绍基于 Mihomo 内核的 FlClash 安装、导入订阅与开机自启设置。</p>
+          <a href="windows-flclash-beginner-guide.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="mihomo party 桌面端教程：覆写规则与 tun 虚拟网卡开启 windows 演示 mihomo party 的简洁界面操作、自动测速与分流配置。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            Windows · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="windows-mihomo-party-guide.html" style="color:var(--text);">Mihomo Party 桌面端教程：覆写规则与 TUN 虚拟网卡开启</a></h2>
+          <p>演示 Mihomo Party 的简洁界面操作、自动测速与分流配置。</p>
+          <a href="windows-mihomo-party-guide.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="clash nyanpasu 桌面端配置指南与多订阅管理技巧 windows 讲解 clash nyanpasu 的内核切换、订阅分组与日志查看方法。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            Windows · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="windows-clash-nyanpasu-guide.html" style="color:var(--text);">Clash Nyanpasu 桌面端配置指南与多订阅管理技巧</a></h2>
+          <p>讲解 Clash Nyanpasu 的内核切换、订阅分组与日志查看方法。</p>
+          <a href="windows-clash-nyanpasu-guide.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="windows 开启 tun 模式失败或无权限？服务模式安装教程 windows 解决 clash 类客户端启用虚拟网卡时常见的服务未安装报错。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            Windows · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="windows-tun-mode-service-fix.html" style="color:var(--text);">Windows 开启 TUN 模式失败或无权限？服务模式安装教程</a></h2>
+          <p>解决 Clash 类客户端启用虚拟网卡时常见的服务未安装报错。</p>
+          <a href="windows-tun-mode-service-fix.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="windows cmd / powershell 与 git、npm 终端走代理设置方法 windows 提供 `http_proxy` 环境变量与 `git config` 代理命令及取消方法。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            Windows · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="windows-terminal-git-npm-proxy.html" style="color:var(--text);">Windows CMD / PowerShell 与 Git、npm 终端走代理设置方法</a></h2>
+          <p>提供 `HTTP_PROXY` 环境变量与 `git config` 代理命令及取消方法。</p>
+          <a href="windows-terminal-git-npm-proxy.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="wsl2 子系统如何共享 windows 本机代理节点？ windows 解决 wsl2 访问宿主机代理端口的镜像网络（mirrored）或网关配置。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            Windows · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="windows-wsl2-proxy-configuration.html" style="color:var(--text);">WSL2 子系统如何共享 Windows 本机代理节点？</a></h2>
+          <p>解决 WSL2 访问宿主机代理端口的镜像网络（mirrored）或网关配置。</p>
+          <a href="windows-wsl2-proxy-configuration.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="windows uwp 应用与微软商店无法联网？回环代理解除教程 windows 使用客户端内置 loopback 工具允许 uwp 应用通过本地代理。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            Windows · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="windows-uwp-loopback-fix.html" style="color:var(--text);">Windows UWP 应用与微软商店无法联网？回环代理解除教程</a></h2>
+          <p>使用客户端内置 Loopback 工具允许 UWP 应用通过本地代理。</p>
+          <a href="windows-uwp-loopback-fix.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="macos 苹果电脑安装 clash verge rev 与权限授权完整教程 macos 覆盖 apple silicon/intel 安装、首次打开安全性提示处理与代理开启。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            macOS · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="macos-clash-verge-setup.html" style="color:var(--text);">macOS 苹果电脑安装 Clash Verge Rev 与权限授权完整教程</a></h2>
+          <p>覆盖 Apple Silicon/Intel 安装、首次打开安全性提示处理与代理开启。</p>
+          <a href="macos-clash-verge-setup.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="macos 端 stash 客户端导入订阅与规则分流设置教程 macos 介绍 stash 桌面版与 icloud 同步配置、mitm 与重写基础概念。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            macOS · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="macos-stash-desktop-guide.html" style="color:var(--text);">macOS 端 Stash 客户端导入订阅与规则分流设置教程</a></h2>
+          <p>介绍 Stash 桌面版与 iCloud 同步配置、MITM 与重写基础概念。</p>
+          <a href="macos-stash-desktop-guide.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="surge for mac 基础配置教程：托管订阅与策略组切换 macos 面向 surge 用户讲解标准配置文件导入与增强模式使用。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            macOS · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="macos-surge-basic-setup.html" style="color:var(--text);">Surge for Mac 基础配置教程：托管订阅与策略组切换</a></h2>
+          <p>面向 Surge 用户讲解标准配置文件导入与增强模式使用。</p>
+          <a href="macos-surge-basic-setup.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="macos terminal / iterm2 终端快捷开启与关闭代理别名设置 macos 在 `~/.zshrc` 中添加一行命令实现终端代理一键开关。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            macOS · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="macos-terminal-zsh-proxy.html" style="color:var(--text);">macOS Terminal / iTerm2 终端快捷开启与关闭代理别名设置</a></h2>
+          <p>在 `~/.zshrc` 中添加一行命令实现终端代理一键开关。</p>
+          <a href="macos-terminal-zsh-proxy.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="macos 下 homebrew 与 docker desktop 镜像拉取代理配置 macos 演示 docker desktop proxies 设置及终端环境加速拉取。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            macOS · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="macos-homebrew-docker-proxy.html" style="color:var(--text);">macOS 下 Homebrew 与 Docker Desktop 镜像拉取代理配置</a></h2>
+          <p>演示 Docker Desktop Proxies 设置及终端环境加速拉取。</p>
+          <a href="macos-homebrew-docker-proxy.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="iphone / ipad 小火箭 shadowrocket 新手配置全流程 ios 包含订阅添加、延迟测试、连通性测试与全局路由“配置”模式选择。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            iOS · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="ios-shadowrocket-beginner-guide.html" style="color:var(--text);">iPhone / iPad 小火箭 Shadowrocket 新手配置全流程</a></h2>
+          <p>包含订阅添加、延迟测试、连通性测试与全局路由“配置”模式选择。</p>
+          <a href="ios-shadowrocket-beginner-guide.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="shadowrocket 小火箭如何导入与更新分流规则（去广告与国内直连） ios 演示在配置页面添加常用分流规则并开启按需连接。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            iOS · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="ios-shadowrocket-rules-update.html" style="color:var(--text);">Shadowrocket 小火箭如何导入与更新分流规则（去广告与国内直连）</a></h2>
+          <p>演示在配置页面添加常用分流规则并开启按需连接。</p>
+          <a href="ios-shadowrocket-rules-update.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="ios 端 stash 客户端订阅导入与策略组自动测速教程 ios 详解 stash 对 clash 订阅的原生兼容及规则覆写技巧。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            iOS · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="ios-stash-setup-guide.html" style="color:var(--text);">iOS 端 Stash 客户端订阅导入与策略组自动测速教程</a></h2>
+          <p>详解 Stash 对 Clash 订阅的原生兼容及规则覆写技巧。</p>
+          <a href="ios-stash-setup-guide.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="ios 端 loon 客户端入门教程：订阅添加与节点筛选 ios 介绍 loon 的简洁规则界面、插件开关与分流配置方法。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            iOS · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="ios-loon-setup-guide.html" style="color:var(--text);">iOS 端 Loon 客户端入门教程：订阅添加与节点筛选</a></h2>
+          <p>介绍 Loon 的简洁规则界面、插件开关与分流配置方法。</p>
+          <a href="ios-loon-setup-guide.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="quantumult x（圈x）订阅导入与基础分流配置指南 ios 讲解圈x 资源解析器概念、节点订阅添加与常见规则切换。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            iOS · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="ios-quantumult-x-guide.html" style="color:var(--text);">Quantumult X（圈X）订阅导入与基础分流配置指南</a></h2>
+          <p>讲解圈X 资源解析器概念、节点订阅添加与常见规则切换。</p>
+          <a href="ios-quantumult-x-guide.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="如何安全切换外区 apple id 下载更新 ios 代理客户端？ ios 提醒仅在 app store 登录下载，切勿在系统 icloud 登录以免锁机。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            iOS · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="ios-apple-id-region-prep.html" style="color:var(--text);">如何安全切换外区 Apple ID 下载更新 iOS 代理客户端？</a></h2>
+          <p>提醒仅在 App Store 登录下载，切勿在系统 iCloud 登录以免锁机。</p>
+          <a href="ios-apple-id-region-prep.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="iphone 按需连接（on demand）设置：切换 wi-fi 自动保活不断流 ios 利用 ios 原生按需连接特性减少锁屏断线与手动重连麻烦。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            iOS · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="ios-on-demand-vpn-auto-connect.html" style="color:var(--text);">iPhone 按需连接（On Demand）设置：切换 Wi-Fi 自动保活不断流</a></h2>
+          <p>利用 iOS 原生按需连接特性减少锁屏断线与手动重连麻烦。</p>
+          <a href="ios-on-demand-vpn-auto-connect.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="android 安卓手机 clash meta for android 安装与订阅配置教程 android 一步步演示导入 clash 订阅、开启绕过中国大陆及自动选择节点。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            Android · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="android-clash-meta-setup.html" style="color:var(--text);">Android 安卓手机 Clash Meta for Android 安装与订阅配置教程</a></h2>
+          <p>一步步演示导入 Clash 订阅、开启绕过中国大陆及自动选择节点。</p>
+          <a href="android-clash-meta-setup.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="android 端 v2rayng 新手教程：订阅导入、分应用代理与更新 android 涵盖 v2rayng 支持 vless reality / hysteria2 的配置与分应用绕过。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            Android · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="android-v2rayng-setup-guide.html" style="color:var(--text);">Android 端 v2rayNG 新手教程：订阅导入、分应用代理与更新</a></h2>
+          <p>涵盖 v2rayNG 支持 VLESS Reality / Hysteria2 的配置与分应用绕过。</p>
+          <a href="android-v2rayng-setup-guide.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="android 端 flclash 手机版配置教程：轻量界面与规则分流 android 介绍 flclash 移动端的一键导入、延迟测速与通知栏快捷开关。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            Android · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="android-flclash-mobile-guide.html" style="color:var(--text);">Android 端 FlClash 手机版配置教程：轻量界面与规则分流</a></h2>
+          <p>介绍 FlClash 移动端的一键导入、延迟测速与通知栏快捷开关。</p>
+          <a href="android-flclash-mobile-guide.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="android 端 sing-box (sfa) 客户端导入订阅与使用说明 android 讲解原生 sing-box android 客户端的 profile 导入与分流优势。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            Android · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="android-singbox-sfm-guide.html" style="color:var(--text);">Android 端 sing-box (SFA) 客户端导入订阅与使用说明</a></h2>
+          <p>讲解原生 sing-box Android 客户端的 Profile 导入与分流优势。</p>
+          <a href="android-singbox-sfm-guide.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="android 端 nekobox 多协议客户端配置与订阅更新教程 android 覆盖 nekobox 的分应用代理、路由设置与自定义 dns 配置。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            Android · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="android-nekobox-setup-guide.html" style="color:var(--text);">Android 端 NekoBox 多协议客户端配置与订阅更新教程</a></h2>
+          <p>覆盖 NekoBox 的分应用代理、路由设置与自定义 DNS 配置。</p>
+          <a href="android-nekobox-setup-guide.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="安卓手机锁屏后代理自动断开？关闭省电限制与后台保活设置 android 汇总小米、华为、oppo、vivo 与三星系统后台保活设置要点。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            Android · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="android-battery-optimization-fix.html" style="color:var(--text);">安卓手机锁屏后代理自动断开？关闭省电限制与后台保活设置</a></h2>
+          <p>汇总小米、华为、OPPO、vivo 与三星系统后台保活设置要点。</p>
+          <a href="android-battery-optimization-fix.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="安卓分应用代理（绕过国内 app）设置教程：网银与外卖不卡顿 android 教你在客户端中将微信、支付宝、银行类 app 加入直连白名单。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            Android · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="android-per-app-proxy-guide.html" style="color:var(--text);">安卓分应用代理（绕过国内 App）设置教程：网银与外卖不卡顿</a></h2>
+          <p>教你在客户端中将微信、支付宝、银行类 App 加入直连白名单。</p>
+          <a href="android-per-app-proxy-guide.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="chrome / edge 配合 zeroomega（switchyomega）实现精细分流 浏览器 演示浏览器扩展与本地 7890/10808 端口配合实现按域名切换节点。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            浏览器 · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="browser-switchyomega-zeroomega.html" style="color:var(--text);">Chrome / Edge 配合 ZeroOmega（SwitchyOmega）实现精细分流</a></h2>
+          <p>演示浏览器扩展与本地 7890/10808 端口配合实现按域名切换节点。</p>
+          <a href="browser-switchyomega-zeroomega.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="浏览器开启“安全 dns”导致客户端分流失效？排查与调整教程 浏览器 说明 chrome/edge 内置 doh 与 clash fake-ip 模式冲突时的处理方法。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            浏览器 · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="browser-doh-disable-conflict.html" style="color:var(--text);">浏览器开启“安全 DNS”导致客户端分流失效？排查与调整教程</a></h2>
+          <p>说明 Chrome/Edge 内置 DoH 与 Clash Fake-IP 模式冲突时的处理方法。</p>
+          <a href="browser-doh-disable-conflict.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="同一 wi-fi 下开启“允许局域网连接”：让 switch / ps5 / 电视走代理 跨设备 无需刷路由器，直接用电脑充当局域网代理网关的详细步骤。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            跨设备 · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="lan-proxy-sharing-for-tv-console.html" style="color:var(--text);">同一 Wi-Fi 下开启“允许局域网连接”：让 Switch / PS5 / 电视走代理</a></h2>
+          <p>无需刷路由器，直接用电脑充当局域网代理网关的详细步骤。</p>
+          <a href="lan-proxy-sharing-for-tv-console.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="openwrt 软路由 openclash 基础配置教程：导入订阅与内核选择 路由器 介绍 openwrt 下 openclash 的 meta 内核配置、fake-ip 与绕过大陆设置。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            路由器 · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="openwrt-openclash-basic-guide.html" style="color:var(--text);">OpenWrt 软路由 OpenClash 基础配置教程：导入订阅与内核选择</a></h2>
+          <p>介绍 OpenWrt 下 OpenClash 的 Meta 内核配置、Fake-IP 与绕过大陆设置。</p>
+          <a href="openwrt-openclash-basic-guide.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="openwrt 软路由 passwall 入门教程：分流模式与节点切换 路由器 讲解 passwall 的订阅管理、分流规则列表与 dns 防泄漏设置。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            路由器 · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="openwrt-passwall-basic-guide.html" style="color:var(--text);">OpenWrt 软路由 PassWall 入门教程：分流模式与节点切换</a></h2>
+          <p>讲解 PassWall 的订阅管理、分流规则列表与 DNS 防泄漏设置。</p>
+          <a href="openwrt-passwall-basic-guide.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="ubuntu / linux 桌面端安装 clash verge rev 与环境变量代理 linux 覆盖 appimage / deb 安装、系统代理与 gnome/kde 网络配置。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            Linux · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="linux-desktop-clash-verge.html" style="color:var(--text);">Ubuntu / Linux 桌面端安装 Clash Verge Rev 与环境变量代理</a></h2>
+          <p>覆盖 AppImage / deb 安装、系统代理与 GNOME/KDE 网络配置。</p>
+          <a href="linux-desktop-clash-verge.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="linux 服务器与无桌面环境使用 sing-box systemd 服务配置 linux 演示在命令行环境下通过 json 配置启动代理并设置开机自启。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            Linux · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="linux-singbox-cli-systemd.html" style="color:var(--text);">Linux 服务器与无桌面环境使用 sing-box systemd 服务配置</a></h2>
+          <p>演示在命令行环境下通过 JSON 配置启动代理并设置开机自启。</p>
+          <a href="linux-singbox-cli-systemd.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="导入订阅提示 403 / 超时 / 格式错误？5 步快速定位原因 故障排查 排查节点被屏蔽导致拉取失败、ua 标识限制与链接复制不完整问题。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            故障排查 · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="subscription-error-403-timeout.html" style="color:var(--text);">导入订阅提示 403 / 超时 / 格式错误？5 步快速定位原因</a></h2>
+          <p>排查节点被屏蔽导致拉取失败、UA 标识限制与链接复制不完整问题。</p>
+          <a href="subscription-error-403-timeout.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="开启代理后国内网站或微信图片变慢？分流规则核查教程 故障排查 检查是否误开全局（global）模式或 geoip 数据库未及时更新。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            故障排查 · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="fix-slow-domestic-sites.html" style="color:var(--text);">开启代理后国内网站或微信图片变慢？分流规则核查教程</a></h2>
+          <p>检查是否误开全局（Global）模式或 GeoIP 数据库未及时更新。</p>
+          <a href="fix-slow-domestic-sites.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="关闭代理软件后浏览器上不了网？清理残留系统代理设置 故障排查 图文步骤演示 windows internet 选项与 macos 网络代理的手动复位。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            故障排查 · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="fix-system-proxy-not-cleared.html" style="color:var(--text);">关闭代理软件后浏览器上不了网？清理残留系统代理设置</a></h2>
+          <p>图文步骤演示 Windows Internet 选项与 macOS 网络代理的手动复位。</p>
+          <a href="fix-system-proxy-not-cleared.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="节点全部超时或 tls 握手失败？校准系统时间与时区教程 故障排查 说明如何开启 windows、macos、android 与 ios 自动时间同步。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            故障排查 · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="fix-tls-handshake-system-time.html" style="color:var(--text);">节点全部超时或 TLS 握手失败？校准系统时间与时区教程</a></h2>
+          <p>说明如何开启 Windows、macOS、Android 与 iOS 自动时间同步。</p>
+          <a href="fix-tls-handshake-system-time.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="访问 chatgpt / claude 提示地区不可用或报错？节点切换排查 故障排查 指导如何筛选支持 ai 服务的落地地区并清理浏览器旧 cookie。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            故障排查 · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="fix-chatgpt-access-denied.html" style="color:var(--text);">访问 ChatGPT / Claude 提示地区不可用或报错？节点切换排查</a></h2>
+          <p>指导如何筛选支持 AI 服务的落地地区并清理浏览器旧 Cookie。</p>
+          <a href="fix-chatgpt-access-denied.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="观看 netflix / disney+ 提示检测到代理？解锁节点筛选技巧 故障排查 说明如何切换原生解锁节点并避免本地 ipv6 泄漏暴露真实位置。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            故障排查 · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="fix-netflix-proxy-detected.html" style="color:var(--text);">观看 Netflix / Disney+ 提示检测到代理？解锁节点筛选技巧</a></h2>
+          <p>说明如何切换原生解锁节点并避免本地 IPv6 泄漏暴露真实位置。</p>
+          <a href="fix-netflix-proxy-detected.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="如何给 clash 添加自定义直连域名规则（公司内网 / nas 域名）？ 进阶规则 通过 `rules` 与覆写（script/mixin）将特定域名固定为 `direct`。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            进阶规则 · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="custom-direct-domain-rules.html" style="color:var(--text);">如何给 Clash 添加自定义直连域名规则（公司内网 / NAS 域名）？</a></h2>
+          <p>通过 `rules` 与覆写（Script/Mixin）将特定域名固定为 `DIRECT`。</p>
+          <a href="custom-direct-domain-rules.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="如何强制指定某个海外域名走特定地区节点（如固定走美国/日本）？ 进阶规则 编写简单 `domain-suffix` 规则将特定站点绑定到指定策略组。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            进阶规则 · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="custom-proxy-domain-rules.html" style="color:var(--text);">如何强制指定某个海外域名走特定地区节点（如固定走美国/日本）？</a></h2>
+          <p>编写简单 `DOMAIN-SUFFIX` 规则将特定站点绑定到指定策略组。</p>
+          <a href="custom-proxy-domain-rules.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="策略组“自动选择（url-test）”与“故障转移（fallback）”设置区别 进阶规则 理解自动测速选优与主备切换两种自动策略组的适用场景。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            进阶规则 · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="auto-select-url-test-group.html" style="color:var(--text);">策略组“自动选择（url-test）”与“故障转移（fallback）”设置区别</a></h2>
+          <p>理解自动测速选优与主备切换两种自动策略组的适用场景。</p>
+          <a href="auto-select-url-test-group.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="如何手动更新客户端 geoip / geosite 规则库保持分流准确？ 进阶规则 设置客户端自动更新周期（如每 7 天），防止新国内域名误走代理。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            进阶规则 · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="update-geoip-geosite-database.html" style="color:var(--text);">如何手动更新客户端 GeoIP / GeoSite 规则库保持分流准确？</a></h2>
+          <p>设置客户端自动更新周期（如每 7 天），防止新国内域名误走代理。</p>
+          <a href="update-geoip-geosite-database.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="telegram 电报客户端内置 socks5/http 代理单独设置教程 应用配置 无需开启全局代理，直接在 telegram 设置中填入本地代理端口。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            应用配置 · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="telegram-proxy-in-app-setup.html" style="color:var(--text);">Telegram 电报客户端内置 SOCKS5/HTTP 代理单独设置教程</a></h2>
+          <p>无需开启全局代理，直接在 Telegram 设置中填入本地代理端口。</p>
+          <a href="telegram-proxy-in-app-setup.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="discord 语音频道一直显示“正在连接 rtc”？开启 udp 转发设置 应用配置 排查客户端 tun 模式与节点 udp 支持，解决语音连不上的问题。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            应用配置 · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="discord-voice-udp-fix.html" style="color:var(--text);">Discord 语音频道一直显示“正在连接 RTC”？开启 UDP 转发设置</a></h2>
+          <p>排查客户端 TUN 模式与节点 UDP 支持，解决语音连不上的问题。</p>
+          <a href="discord-voice-udp-fix.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="steam / epic 商店社区打不开但下载要走直连？分流配置思路 应用配置 让商店网页走代理而游戏下载 cdn 走本地满速宽带的实用技巧。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            应用配置 · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="steam-ea-game-store-proxy.html" style="color:var(--text);">Steam / Epic 商店社区打不开但下载要走直连？分流配置思路</a></h2>
+          <p>让商店网页走代理而游戏下载 CDN 走本地满速宽带的实用技巧。</p>
+          <a href="steam-ea-game-store-proxy.html">阅读全文 →</a>
+        </article>
+<article class="tile sec-item" data-search="更换电脑或重装系统前如何备份客户端配置文件与自定义规则？ 维护技巧 找到 clash verge rev、v2rayn 与小火箭的本地配置目录并安全备份。">
+          <div style="font-size:0.82rem;color:var(--text-3);">
+            <span class="badge">使用教程</span>
+            维护技巧 · 更新：<time datetime="2027-12-15">2027-12-15</time>
+          </div>
+          <h2 style="margin:0;font-size:1.1rem;"><a href="export-and-backup-client-config.html" style="color:var(--text);">更换电脑或重装系统前如何备份客户端配置文件与自定义规则？</a></h2>
+          <p>找到 Clash Verge Rev、v2rayN 与小火箭的本地配置目录并安全备份。</p>
+          <a href="export-and-backup-client-config.html">阅读全文 →</a>
+        </article>
+      </div>
+    </main>
+    <footer class="studio-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <h2>VPNGo 机场节点知识库</h2>
+            <p style="margin:0 0 0.75rem;color:var(--text-2);font-size:0.88rem;">
+              vpngo.vip 机场节点知识库围绕首选机场VPN推荐，系统整理代理协议原理、节点线路差异、服务对比、排行测评与客户端教程。
+            </p>
+            <p style="margin:0;color:var(--text-3);font-size:0.82rem;">
+              提示：本站仅提供技术知识整理与公开信息参考，价格、套餐与节点状态以各服务商官方最新公告为准。
+            </p>
+          </div>
+          <div>
+            <h2>主要栏目</h2>
+            <ul>
+              <li><a href="../knowledge/index.html">知识库</a></li>
+              <li><a href="../recommendations/index.html">机场推荐</a></li>
+              <li><a href="../rankings/index.html">机场排行</a></li>
+              <li><a href="../reviews/index.html">机场测评</a></li>
+              <li><a href="../tutorials/index.html">使用教程</a></li>
+              <li><a href="../blog/index.html">博客文章</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>站点信息</h2>
+            <ul>
+              <li><a href="../search.html">站内搜索</a></li>
+              <li><a href="../about.html">关于我们</a></li>
+              <li><a href="../contact.html">联系我们</a></li>
+              <li><a href="../privacy.html">隐私说明</a></li>
+              <li><a href="../sitemap.xml">站点地图</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2027 VPNGo 机场节点知识库 (vpngo.vip)</span>
+          <span>纯 HTML + 原生 CSS · 严格相对路径</span>
+        </div>
+      </div>
+    </footer>
+    <script>
+      (function () {
+        var input = document.getElementById('sec-filter');
+        var items = document.querySelectorAll('.sec-item');
+        if (!input) return;
+        input.addEventListener('input', function () {
+          var q = input.value.trim().toLowerCase();
+          items.forEach(function (el) {
+            var txt = el.getAttribute('data-search') || '';
+            el.style.display = !q || txt.indexOf(q) !== -1 ? '' : 'none';
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>

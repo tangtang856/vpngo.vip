@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#f8fafc"/>
+  <rect x="80" y="60" width="480" height="240" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="320" y="105" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#0f172a">多维度机场参考排行</text>
+  <rect x="120" y="135" width="400" height="24" rx="6" fill="#eff6ff"/>
+  <rect x="120" y="135" width="350" height="24" rx="6" fill="#1d4ed8"/>
+  <rect x="120" y="180" width="400" height="24" rx="6" fill="#eff6ff"/>
+  <rect x="120" y="180" width="305" height="24" rx="6" fill="#0f766e"/>
+  <rect x="120" y="225" width="400" height="24" rx="6" fill="#eff6ff"/>
+  <rect x="120" y="225" width="260" height="24" rx="6" fill="#3b82f6"/>
+</svg>

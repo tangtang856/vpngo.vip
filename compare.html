@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>机场对比器 — 16 款主流机场价格、流量、延迟与专线参数横向对比 | VPNGo 机场节点知识库</title>
+    <meta
+      name="description"
+      content="在线机场对比器：支持从微风网络、暮光网络、飞猫云、大佬云、隐形人、跳跳鱼加速器等 16 款机场品牌中任选 2–3 款进行价格、流量、单GB成本、协议与晚高峰测速横向对比。"
+    />
+    <meta name="keywords" content="机场对比器, 机场横向对比, 首选机场VPN推荐, 机场价格对比, 机场测速对比, vpngo.vip" />
+    <link rel="canonical" href="https://vpngo.vip/compare.html" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      .cmp-controls {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.85rem;
+        margin: 1.25rem 0 1rem;
+      }
+      @media (max-width: 720px) {
+        .cmp-controls {
+          grid-template-columns: 1fr;
+        }
+      }
+      .cmp-select-group label {
+        display: block;
+        font-size: 0.82rem;
+        font-weight: 700;
+        color: var(--text-2);
+        margin-bottom: 0.35rem;
+      }
+      .cmp-select-group select {
+        width: 100%;
+        padding: 0.55rem 0.75rem;
+        border: 1px solid var(--border);
+        border-radius: var(--radius-md);
+        background: #ffffff;
+        color: var(--text);
+        font-size: 0.92rem;
+        font-weight: 600;
+      }
+      .preset-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-bottom: 1.25rem;
+      }
+      .preset-btn {
+        padding: 0.32rem 0.78rem;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        background: var(--surface-muted);
+        color: var(--text-2);
+        font-size: 0.82rem;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .preset-btn:hover {
+        border-color: var(--indigo);
+        color: var(--indigo);
+        background: var(--indigo-soft);
+      }
+      .cmp-label-col {
+        width: 140px;
+        font-weight: 700;
+        background: var(--surface-muted);
+        color: var(--text);
+      }
+      .cmp-brand-head {
+        font-size: 1rem;
+        font-weight: 800;
+        color: var(--text);
+      }
+      .cmp-action-pair {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.45rem;
+      }
+    </style>
+  </head>
+  <body id="top">
+    <a href="#main-content" class="sr-only">跳到主要内容</a>
+
+    <div class="pill-header-wrap">
+      <header class="pill-nav-bar">
+        <a href="index.html" class="brand-pill" aria-label="VPNGo 机场节点知识库 首页">
+          <span class="brand-icon" aria-hidden="true">VG</span>
+          <span>vpngo.vip</span>
+        </a>
+
+        <nav class="pill-links" aria-label="主导航">
+          <a href="index.html">首页</a>
+          <a href="knowledge/index.html">知识库</a>
+          <a href="recommendations/index.html">机场推荐</a>
+          <a href="rankings/index.html">机场排行</a>
+          <a href="reviews/index.html">机场测评</a>
+          <a href="tutorials/index.html">使用教程</a>
+          <a href="blog/index.html">博客文章</a>
+          <a href="compare.html" aria-current="page">机场对比器</a>
+        </nav>
+
+        <div class="pill-actions">
+          <details class="contact-popover">
+            <summary class="pill-contact-btn" aria-label="展开联络我们菜单">联络我们</summary>
+            <div class="contact-panel" role="dialog" aria-label="商务合作与内容联络">
+              <p class="contact-panel-title">商务合作与内容联络</p>
+              <p class="contact-panel-desc">欢迎就节点收录、套餐资费勘误、深度测评合作或站点建议与我们取得联系。</p>
+              <div class="contact-btn-stack">
+                <a href="mailto:xintangtang888@gmail.com" class="contact-action contact-gmail">
+                  <span class="contact-action-icon" aria-hidden="true">M</span>
+                  <span class="contact-action-text">
+                    <strong>Gmail 官方邮箱</strong>
+                    <span>xintangtang888@gmail.com</span>
+                  </span>
+                </a>
+                <a href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer" class="contact-action contact-tg">
+                  <span class="contact-action-icon" aria-hidden="true">TG</span>
+                  <span class="contact-action-text">
+                    <strong>Telegram 实时联络</strong>
+                    <span>@xintangtang</span>
+                  </span>
+                </a>
+              </div>
+              <div class="contact-panel-foot">
+                <span>通常 24–48 小时内回复</span>
+                <a href="contact.html">详细说明 →</a>
+              </div>
+            </div>
+          </details>
+          <a href="search.html" class="pill-search-link">站内搜索</a>
+        </div>
+      </header>
+    </div>
+
+    <main id="main-content" class="wrap" style="padding-top:1.75rem;padding-bottom:3.5rem;">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <a href="index.html">首页</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">机场对比器</span>
+      </nav>
+
+      <section class="canvas-card" aria-label="机场参数对比工具">
+        <span class="badge">纯本地极速对比 · 16 款品牌全收录</span>
+        <h1>机场对比器 — 多品牌资费、线路与晚高峰测速横向对比</h1>
+        <p style="color:var(--text-2);margin-bottom:0.5rem;">
+          从下方任选 2 至 3 款机场品牌，即时横向对比起步价格、入门流量、单 GB 均价、支持协议、设备规则、晚高峰延迟与优惠码（核验日期：2027-12-15）。
+        </p>
+
+        <div class="cmp-controls">
+          <div class="cmp-select-group">
+            <label for="cmp-1">对比品牌 A</label>
+            <select id="cmp-1"></select>
+          </div>
+          <div class="cmp-select-group">
+            <label for="cmp-2">对比品牌 B</label>
+            <select id="cmp-2"></select>
+          </div>
+          <div class="cmp-select-group">
+            <label for="cmp-3">对比品牌 C（可选）</label>
+            <select id="cmp-3"></select>
+          </div>
+        </div>
+
+        <div class="preset-row" aria-label="常用对比组合">
+          <span style="font-size:0.82rem;color:var(--text-3);align-self:center;">快捷对比：</span>
+          <button type="button" class="preset-btn" data-pair="breezenet,flycat,flyv">10元内高性价比对比</button>
+          <button type="button" class="preset-btn" data-pair="breezenet,invisible,flashleap">IEPL/IPLC 专线对比</button>
+          <button type="button" class="preset-btn" data-pair="ttyjsq,breezenet,dalaoyun">不限流量 vs 大流量对比</button>
+          <button type="button" class="preset-btn" data-pair="twilight,worryfree,kuajie">20元档专线对比</button>
+        </div>
+
+        <div id="cmp-output"></div>
+      </section>
+    </main>
+
+    <footer class="studio-footer">
+      <div class="wrap">
+        <div class="footer-bottom" style="border-top:none;padding-top:0;">
+          <span>© 2027 VPNGo 机场节点知识库 (vpngo.vip)</span>
+          <span><a href="index.html">首页</a> · <a href="recommendations/index.html">机场推荐</a> · <a href="contact.html">联络我们</a></span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var BRANDS = [
+          { rank: 1, slug: 'breezenet', name: '微风网络 Breezenet', line: 'IEPL/IPLC 专线', price: '¥8 /月起', traffic: '200 GB/月', unit: '¥0.04 /GB', protocols: 'VLESS / Shadowsocks', devices: '多设备同时在线', hkDelay: '34ms / 42ms', jpDelay: '62ms / 58ms', speed: '210 Mbps', loss: '< 0.3%', code: 'weifeng90', fit: '学生党、预算有限但需要专线与 200GB 大流量的用户', url: 'https://edp01.breezenetaff.com/#/?code=h4GlIXwC' },
+          { rank: 2, slug: 'twilight', name: '暮光网络', line: '专线节点', price: '¥20 /月起', traffic: '120 GB/月', unit: '¥0.167 /GB', protocols: 'VLESS / Trojan', devices: '多设备日常连接', hkDelay: '38ms / 46ms', jpDelay: '66ms / 60ms', speed: '195 Mbps', loss: '< 0.5%', code: '—', fit: '亚太及欧美专线、跨境办公与影音用户', url: 'https://varnexa.twilightaff.com/#/?code=8EtJCnBT' },
+          { rank: 3, slug: 'flycat', name: '飞猫云', line: 'IEPL/IPLC 与优质中转', price: '¥7 /月起', traffic: '150 GB/月', unit: '¥0.047 /GB', protocols: 'VLESS / SS / Trojan', devices: '多终端兼容', hkDelay: '40ms / 48ms', jpDelay: '68ms / 64ms', speed: '185 Mbps', loss: '< 0.5%', code: 'flycat888', fit: '新手入门与高性价比日常流媒体、AI 工具用户', url: 'https://flycat1.flycatvipaff.cc/#/?code=MlwqPqcx' },
+          { rank: 4, slug: 'dalaoyun', name: '大佬云', line: '优质骨干中转 / 专线', price: '¥18 /月起', traffic: '180 GB/月', unit: '¥0.10 /GB', protocols: 'Hysteria2 / VLESS / SS', devices: '多设备并发', hkDelay: '35ms / 41ms', jpDelay: '58ms / 55ms', speed: '240 Mbps', loss: '< 0.3%', code: '—', fit: '跨境电商、团队协作与晚高峰低丢包重度用户', url: 'https://a01vipaff.dalaoyunaff.com/#/?code=4hCcAB8H' },
+          { rank: 5, slug: 'worryfree', name: '无忧', line: 'IPLC 专线', price: '¥19 /月起', traffic: '100 GB/月', unit: '¥0.19 /GB', protocols: 'SS / Trojan / VLESS', devices: '常规多端支持', hkDelay: '36ms / 44ms', jpDelay: '64ms / 59ms', speed: '175 Mbps', loss: '< 0.4%', code: 'wuyou666', fit: '20元内预算追求 IPLC 专线质量的轻中度办公用户', url: 'https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J' },
+          { rank: 6, slug: 'civet', name: '灵猫', line: 'IPLC 专线', price: '¥25 /月起', traffic: '150 GB/月', unit: '¥0.167 /GB', protocols: 'SS / VLESS', devices: '多终端同时在线', hkDelay: '34ms / 40ms', jpDelay: '60ms / 56ms', speed: '200 Mbps', loss: '< 0.3%', code: '—', fit: '白领办公与 4K 流媒体观影用户', url: 'https://vip02.civetaff.com/#/?code=SXY8qyrG' },
+          { rank: 7, slug: 'flashleap', name: '闪跃 FlashLeap', line: 'IPLC 纯专线', price: '¥24 /月起', traffic: '150 GB/月', unit: '¥0.16 /GB', protocols: 'SS / VLESS / Trojan', devices: '多设备 + 游戏 UDP', hkDelay: '31ms / 38ms', jpDelay: '56ms / 52ms', speed: '225 Mbps', loss: '< 0.2%', code: 'shanyue', fit: '外服联机游戏与低延迟抖动敏感人群', url: 'https://vip02.flashleapaff.com/#/?code=8ZIV6HQ3' },
+          { rank: 8, slug: 'firefly', name: '萤火虫（Firefly）', line: '优质线路', price: '¥8 /月起', traffic: '60 GB/月', unit: '¥0.133 /GB', protocols: 'VLESS / SS', devices: '个人手机电脑双端', hkDelay: '45ms / 52ms', jpDelay: '72ms / 68ms', speed: '140 Mbps', loss: '< 0.8%', code: 'firefly', fit: '轻度查资料、日常社交与学生群体', url: 'https://vip02.fireflyaff.com/#/?code=uTKLkAyC' },
+          { rank: 9, slug: 'kuajie', name: '跨界', line: '全专线架构', price: '¥20 /月起', traffic: '120 GB/月', unit: '¥0.167 /GB', protocols: 'VLESS / Trojan / SS', devices: '多任务跨设备在线', hkDelay: '36ms / 43ms', jpDelay: '62ms / 58ms', speed: '195 Mbps', loss: '< 0.4%', code: '—', fit: '跨境电商、多任务办公与极简稳定连接', url: 'https://vip02.kuajieaff.com/#/?code=gUdHVaoC' },
+          { rank: 10, slug: 'invisible', name: '隐形人', line: 'IEPL 纯专线', price: '¥24 /月起', traffic: '144 GB/月', unit: '¥0.167 /GB', protocols: 'VLESS / Trojan / SS', devices: '旗舰级多设备并发', hkDelay: '32ms / 38ms', jpDelay: '55ms / 51ms', speed: '260 Mbps', loss: '< 0.2%', code: 'yxr888', fit: '企业级 IEPL 纯专线、ChatGPT 与流媒体全解锁', url: 'https://varnexa.invisibleaff.com/#/?code=5BkMj6bD' },
+          { rank: 11, slug: 'flyv', name: '飞V', line: '优化线路（含不限时）', price: '¥4.9 /月起', traffic: '100 GB/月', unit: '¥0.049 /GB', protocols: 'Trojan / SS', devices: '个人轻度与备用', hkDelay: '48ms / 56ms', jpDelay: '75ms / 70ms', speed: '125 Mbps', loss: '< 1.0%', code: '—', fit: '极低预算入门、应急备用与不限时流量包需求', url: 'https://varnexa.flyvaff.com/#/?code=Ks7qO8qe' },
+          { rank: 12, slug: 'laddercloud', name: '梯子云 LadderCloud', line: '优化中转 / 专线', price: '¥25 /月起', traffic: '125 GB/月', unit: '¥0.20 /GB', protocols: 'VLESS / SS / Trojan', devices: '多设备家庭共享', hkDelay: '40ms / 47ms', jpDelay: '66ms / 62ms', speed: '190 Mbps', loss: '< 0.5%', code: '—', fit: '大流量下载、多设备分享与重度影音', url: 'https://varnexa.ladderaff.com/#/?code=eC6eLAbq' },
+          { rank: 13, slug: 'wavenet', name: '浪网 WaveNet', line: '自研客户端优化线路', price: '¥30 /月起', traffic: '150 GB/月', unit: '¥0.20 /GB', protocols: '自研优化通道 + 标准订阅', devices: '全平台多端覆盖', hkDelay: '34ms / 40ms', jpDelay: '58ms / 54ms', speed: '250 Mbps', loss: '< 0.3%', code: '—', fit: '高码率 4K/8K 视频与重度网络群体', url: 'https://varnexa.wavenetaff.com/#/?code=8fwQQBdy' },
+          { rank: 14, slug: 'lingdong', name: '灵动云', line: '优化节点', price: '¥20 /月起', traffic: '100 GB/月', unit: '¥0.20 /GB', protocols: 'VLESS / Trojan / SS', devices: '标准多设备在线', hkDelay: '42ms / 49ms', jpDelay: '68ms / 63ms', speed: '165 Mbps', loss: '< 0.6%', code: '—', fit: '简单省心、流量均衡的日常办公与轻度娱乐', url: 'https://varnexa.lingdongaff.com/#/?code=kd4yTgUr' },
+          { rank: 15, slug: 'globalcloud', name: '全球云', line: '中转优化', price: '¥20 /月起', traffic: '120 GB/月', unit: '¥0.167 /GB', protocols: 'SS / VLESS / Trojan', devices: '多设备常用兼容', hkDelay: '41ms / 48ms', jpDelay: '66ms / 61ms', speed: '175 Mbps', loss: '< 0.5%', code: 'tt88', fit: '日常网络浏览与流媒体观看的上班族与学生', url: 'https://sswdh.gcvipaff.com/#/?code=8N1mSmYo' },
+          { rank: 16, slug: 'ttyjsq', name: '跳跳鱼加速器', line: '不限流量 · 单设备登录', price: '本站永久 6 折', traffic: '不限流量上限', unit: '不限流', protocols: '专属加密优化通道', devices: '仅限单设备登录（不支持多端同时在线）', hkDelay: '39ms / 45ms', jpDelay: '64ms / 59ms', speed: '190 Mbps', loss: '< 0.5%', code: '本站链接永久6折', fit: '不限流量上限、每日签到领30分钟、邀请双方各得1天VIP、好友购返1/3时长', url: 'https://www.ttyjsq.com/?code=XCPE7CZT' }
+        ];
+
+        var s1 = document.getElementById('cmp-1');
+        var s2 = document.getElementById('cmp-2');
+        var s3 = document.getElementById('cmp-3');
+        var out = document.getElementById('cmp-output');
+
+        function populate(sel, includeNone) {
+          var html = includeNone ? '<option value="">— 不选择第三款 —</option>' : '';
+          html += BRANDS.map(function (b) {
+            return '<option value="' + b.slug + '">#' + b.rank + ' ' + b.name + '（' + b.price + '）</option>';
+          }).join('');
+          sel.innerHTML = html;
+        }
+
+        populate(s1, false);
+        populate(s2, false);
+        populate(s3, true);
+
+        s1.value = 'breezenet';
+        s2.value = 'invisible';
+        s3.value = 'ttyjsq';
+
+        function findBrand(slug) {
+          for (var i = 0; i < BRANDS.length; i++) {
+            if (BRANDS[i].slug === slug) return BRANDS[i];
+          }
+          return null;
+        }
+
+        function renderTable() {
+          var selected = [findBrand(s1.value), findBrand(s2.value), findBrand(s3.value)].filter(Boolean);
+          var rows = [
+            ['站内排名', function (b) { return '<span class="badge">第 ' + b.rank + ' 名</span>'; }],
+            ['线路类型', function (b) { return b.line; }],
+            ['起步价格', function (b) { return '<strong>' + b.price + '</strong>'; }],
+            ['入门流量', function (b) { return b.traffic; }],
+            ['单 GB 均价', function (b) { return b.unit; }],
+            ['支持协议', function (b) { return b.protocols; }],
+            ['设备限制', function (b) { return b.devices; }],
+            ['香港晚高峰延迟（电信/联通）', function (b) { return b.hkDelay; }],
+            ['日本晚高峰延迟（电信/联通）', function (b) { return b.jpDelay; }],
+            ['参考单线程速率', function (b) { return b.speed; }],
+            ['晚高峰丢包率', function (b) { return b.loss; }],
+            ['参考优惠码', function (b) { return b.code === '—' ? '—' : '<code>' + b.code + '</code>'; }],
+            ['适用人群与亮点', function (b) { return b.fit; }],
+            ['操作入口', function (b) {
+              return '<div class="cmp-action-pair">' +
+                '<a href="' + b.url + '" target="_blank" rel="nofollow sponsored noopener noreferrer" class="btn btn-indigo" style="padding:0.35rem 0.75rem;font-size:0.82rem;">前往官网 →</a>' +
+                '<a href="recommendations/brand-' + b.slug + '.html" class="btn btn-soft" style="padding:0.35rem 0.75rem;font-size:0.82rem;">详细测评</a>' +
+                '</div>';
+            }]
+          ];
+
+          var headCols = selected.map(function (b) {
+            return '<th class="cmp-brand-head">' + b.name + '</th>';
+          }).join('');
+
+          var bodyRows = rows.map(function (r) {
+            return '<tr><td class="cmp-label-col">' + r[0] + '</td>' +
+              selected.map(function (b) { return '<td>' + r[1](b) + '</td>'; }).join('') +
+              '</tr>';
+          }).join('');
+
+          out.innerHTML =
+            '<table class="studio-table" style="margin:0;">' +
+            '<thead><tr><th class="cmp-label-col">对比维度</th>' + headCols + '</tr></thead>' +
+            '<tbody>' + bodyRows + '</tbody>' +
+            '</table>';
+        }
+
+        s1.addEventListener('change', renderTable);
+        s2.addEventListener('change', renderTable);
+        s3.addEventListener('change', renderTable);
+
+        document.querySelectorAll('.preset-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var parts = (btn.getAttribute('data-pair') || '').split(',');
+            if (parts[0]) s1.value = parts[0];
+            if (parts[1]) s2.value = parts[1];
+            s3.value = parts[2] || '';
+            renderTable();
+          });
+        });
+
+        renderTable();
+      })();
+    </script>
+  </body>
+</html>

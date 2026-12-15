@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <rect width="640" height="420" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="32" y="32" width="576" height="64" rx="10" fill="#eff6ff"/>
+  <text x="320" y="71" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#1d4ed8">vpngo.vip 机场节点知识体系</text>
+  <g transform="translate(32, 120)">
+    <rect width="176" height="120" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="88" y="48" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#0f172a">知识库</text>
+    <text x="88" y="78" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#64748b">协议 · 专线 · 术语</text>
+    <rect x="200" width="176" height="120" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="288" y="48" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#0f172a">机场推荐</text>
+    <text x="288" y="78" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#64748b">首选机场VPN推荐</text>
+    <rect x="400" width="176" height="120" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="488" y="48" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#0f172a">机场排行</text>
+    <text x="488" y="78" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#64748b">稳定 · 性价比维度</text>
+  </g>
+  <g transform="translate(32, 264)">
+    <rect width="176" height="120" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="88" y="48" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#0f766e">机场测评</text>
+    <text x="88" y="78" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#475569">延迟 · 带宽 · 晚高峰</text>
+    <rect x="200" width="176" height="120" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="288" y="48" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#0f766e">使用教程</text>
+    <text x="288" y="78" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#475569">客户端 · 分流 · 排障</text>
+    <rect x="400" width="176" height="120" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="488" y="48" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#0f766e">博客文章</text>
+    <text x="488" y="78" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#475569">协议演进 · 专题观察</text>
+  </g>
+</svg>

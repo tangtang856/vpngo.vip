@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#eff6ff"/>
+  <rect x="60" y="55" width="520" height="250" rx="16" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+  <text x="320" y="102" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#1d4ed8">延迟 · 吞吐 · 晚高峰实测</text>
+  <polyline points="100,250 175,210 250,225 325,165 400,180 475,140 540,150" fill="none" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="325" cy="165" r="6" fill="#0f766e"/>
+  <circle cx="475" cy="140" r="6" fill="#0f766e"/>
+</svg>
